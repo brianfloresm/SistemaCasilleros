@@ -1,0 +1,9 @@
+# Bloquea acceso web al script SQL y a archivos ocultos
+<FilesMatch "(\.sql|\.md|^\..*)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
+
+# La raíz redirige a la carpeta pública
+RedirectMatch 302 ^/casilleros/?$ /casilleros/public/
